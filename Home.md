@@ -29,6 +29,8 @@ Behavior packs define how an object (entity, item) acts within the game. Possibl
 ## Resource Pack
 Resource packs define the appearance of objects (entity, item, etc.). Possible files/folders include:
 
+- entity
+  - [entity.entity.json](resource_entity)
 - items
   - item.json
 - models
@@ -58,6 +60,7 @@ Minecraft examples: creeper, chicken, wolf, sheep, cow
 **Resource Pack**
 | File | Description |
 | --- | --- |
+| [entity > entity.entity.json](resource_entity) | Definition file of entity |
 | [models > entity > entity.geo.json](resource_models_entity_geo) | Defines the physical appearance of the entity (use Blockbench) |
 | [manifest.json](resource_manifest) | Resource pack definition file |
 | [pack_icon.png](packicon) | Image displayed in Minecraft for the pack |
