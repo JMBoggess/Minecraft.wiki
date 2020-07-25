@@ -31,3 +31,15 @@ Definition file for the resource pack as a whole.
 This must be a unique number for both the `header` and `modules` sections.
 - [UUID Generator](https://www.uuidgenerator.net/)
 - The `header` UUID is referenced in the [Behavior Manifest](behavior_manifest) file
+
+## Modules > Type
+Defines the type of module for the resource pack.
+
+| Type | Description |
+| --- | --- |
+| resources | Resource pack (use in resource packs - commonly used) |
+| data | Behavior pack (use in behavior packs - commonly used) |
+| client_data | Client scripts (use in behavior packs) |
+| interface | |
+| world_template | |
+| skin_pack | |
