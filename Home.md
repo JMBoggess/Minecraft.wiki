@@ -39,6 +39,8 @@ Resource packs define the appearance of objects (entity, item, etc.). Possible f
 - texts
   - en_US.lang
 - textures
+  - entity
+    - [entity.png](resource_textures_entity)
   - items
     - item.png
   - item_texture.json
@@ -62,6 +64,7 @@ Minecraft examples: creeper, chicken, wolf, sheep, cow
 | --- | --- |
 | [entity > entity.entity.json](resource_entity) | Definition file of entity |
 | [models > entity > entity.geo.json](resource_models_entity_geo) | Defines the physical appearance of the entity (use Blockbench) |
+| [textures > entity > entity.png](resource_textures_entity) | Texture image map for the entity (use Blockbench) |
 | [manifest.json](resource_manifest) | Resource pack definition file |
 | [pack_icon.png](packicon) | Image displayed in Minecraft for the pack |
 
