@@ -9,6 +9,8 @@ There is a lot online about Minecraft add-ons. This list are a few of the sites 
 - [Minecraft.net Addons](https://www.minecraft.net/en-us/addons/)
   - Contains sample add-ons (to see the files/code, rename the downloaded file extension to .zip)
   - Vanilla Behavior and Resource Packs (good for reference but I found these to be incomplete)
+- [Bedrock Dev](https://bedrock.dev/)
+  - Unofficial Minecraft Bedrock Edition documentation
 
 # Folder/File Overview
 
