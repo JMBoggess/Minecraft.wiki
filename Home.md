@@ -6,6 +6,8 @@ While attempting to create mods for Minecraft, I found a lack of comprehensive d
 # References
 There is a lot online about Minecraft add-ons. This list are a few of the sites I have found to be helpful.
 
+- [Official Minecraft Add-on](https://minecraft.gamepedia.com/Add-on)
+  - Official Minecraft documentation for Bedrock Add-ons
 - [Minecraft.net Addons](https://www.minecraft.net/en-us/addons/)
   - Contains sample add-ons (to see the files/code, rename the downloaded file extension to .zip)
   - Vanilla Behavior and Resource Packs (good for reference but I found these to be incomplete)
