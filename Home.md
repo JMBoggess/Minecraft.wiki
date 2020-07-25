@@ -31,6 +31,9 @@ Resource packs define the appearance of objects (entity, item, etc.). Possible f
 
 - items
   - item.json
+- models
+  - entity
+    - [models > entity > entity.geo.json](resource_models_entity_geo)
 - texts
   - en_US.lang
 - textures
@@ -42,6 +45,22 @@ Resource packs define the appearance of objects (entity, item, etc.). Possible f
 - [pack_icon.png](packicon)
 
 # File Requirements by Object Type
+
+## Entity
+Minecraft examples: creeper, chicken, wolf, sheep, cow
+
+**Behavior Pack**
+| File | Description |
+| --- | --- |
+| [manifest.json](behavior_manifest) | Behavior pack definition file |
+| [pack_icon.png](packicon) | Image displayed in Minecraft for the pack |
+
+**Resource Pack**
+| File | Description |
+| --- | --- |
+| [models > entity > entity.geo.json](resource_models_entity_geo) | Defines the physical appearance of the entity (use Blockbench) |
+| [manifest.json](resource_manifest) | Resource pack definition file |
+| [pack_icon.png](packicon) | Image displayed in Minecraft for the pack |
 
 ## Items
 Minecraft examples: food (apple, carrot)
