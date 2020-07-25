@@ -30,4 +30,4 @@ Definition file for the resource pack as a whole.
 ## UUID
 This must be a unique number for both the `header` and `modules` sections.
 - [UUID Generator](https://www.uuidgenerator.net/)
-
+- The `header` UUID is referenced in the [Behavior Manifest](behavior_manifest) file
