@@ -12,15 +12,19 @@ There is a lot online about Minecraft add-ons. This list are a few of the sites 
 
 # Folder/File Overview
 
-Behavior Pack
+## Behavior Pack
+Behavior packs define how an object (entity, item) acts within the game. Possible files/folders include:
+
 - items
   - item.json
 - recipes
   - item.json
-- manifest.json
-- pack_icon.png
+- [manifest.json](behavior_manifest)
+- [pack_icon.png](packicon)
 
-Resource Pack
+## Resource Pack
+Resource packs define the appearance of objects (entity, item, etc.). Possible files/folders include:
+
 - items
   - item.json
 - texts
@@ -30,5 +34,29 @@ Resource Pack
     - item.png
   - item_texture.json
 - items_offset_client.json
-- manifest.json
+- [manifest.json](resource_manifest)
+- [pack_icon.png](packicon)
 
+# File Requirements by Object Type
+
+## Items
+Minecraft examples: food (apple, carrot)
+
+**Behavior Pack**
+| File | Description |
+| --- | --- |
+| items > item.json | Defines the item and behavior components |
+| recipes > item.json | Defines how the item is made |
+| [manifest.json](behavior_manifest) | Behavior pack definition file |
+| [pack_icon.png](packicon) | Image displayed in Minecraft for the pack |
+
+**Resource Pack**
+| File | Description |
+| --- | --- |
+| items > item.json | Defines the item and design components |
+| texts > en_US.lang | Language files used for how objects are named and described in the game |
+| textures > items > item.png | 16x16 pixel image of what the item should look like in-game |
+| textures > item_texture.json | Ties the texture image file with the name of the item |
+| items_offset_client.json | How objects should be offset in relation to the item (e.g. the tilt of the hand when eating a carrot ) |
+| [manifest.json](resource_manifest) | Resource pack definition file |
+| [pack_icon.png](packicon) | Image displayed in Minecraft for the pack |
