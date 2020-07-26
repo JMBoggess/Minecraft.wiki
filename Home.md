@@ -1,4 +1,4 @@
-While attempting to create mods for Minecraft, I found a lack of comprehensive documentation online to help the beginner. The resources available provide some information but are still lacking to assist the beginner in building their firs item, entity, etc.  This wiki will contain documentation and links to help the beginner get started creating mods.
+This site is a place to collect documentation, links, and files related to creating add-ons for Microsoft.
 
 # Scope
 - **Bedrock Edition** - this documentation only applies to the bedrock edition of Minecraft
